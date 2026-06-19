@@ -1,0 +1,5 @@
+{
+  "name": "GeoMove Tracker",
+  "description": "A geospatial visualization tool for tracking movement history, calculating distances, and analyzing patterns using AI. Supports CSV import for swing/movement data.",
+  "requestFramePermissions": []
+}
